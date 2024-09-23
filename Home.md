@@ -22,11 +22,6 @@ Welcome to **Codesage**, a comprehensive platform designed to help users practic
 - **User Management**: Admins can view the number of active users, ban/unban users.
 - **Platform Statistics**: Admins can see the total number of questions and various other metrics.
 
-### Data Integrity and Maintenance
-- **Foreign Key Constraints**: `user_id` in `users_progress` references `users(id)` with `ON DELETE CASCADE`, ensuring that when a user is deleted, their progress records are also removed.
-- **Unique Constraints**: Ensure no duplicate usernames, emails, or Leetcode IDs.
-- **Array Fields**: Use arrays (`VARCHAR[]`) for `company_tags` and `topic_tags` in the `questions` table to store multiple tags efficiently.
-
 ## Database Schema
 
 ### Users Table
