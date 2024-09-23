@@ -1,23 +1,5 @@
 # Codesage Wiki
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Key Features](#key-features)
-    - [User Management](#user-management)
-    - [Question Management](#question-management)
-    - [LeetCode Integration](#leetcode-integration)
-    - [Admin Dashboard](#admin-dashboard)
-    - [Data Integrity and Maintenance](#data-integrity-and-maintenance)
-3. [Database Schema](#database-schema)
-    - [Users Table](#users-table)
-    - [Questions Table](#questions-table)
-    - [Users Progress Table](#users-progress-table)
-4. [Potential Use Cases](#potential-use-cases)
-    - [For Users](#for-users)
-    - [For Admins](#for-admins)
-5. [Future Enhancements](#future-enhancements)
-6. [API Documentation](#api-documentation)
-
 ## Introduction
 
 Welcome to **Codesage**, a comprehensive platform designed to help users practice and master Data Structures and Algorithms (DSA) by solving LeetCode questions. Codesage allows users to filter questions based on difficulty, topics, and company tags, and tracks their progress over time. Admins can manage questions, users, and platform statistics. The platform is backed by a robust PostgreSQL database with three main tables: users, questions, and users progress.
