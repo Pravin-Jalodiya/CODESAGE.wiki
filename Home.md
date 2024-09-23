@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Welcome to **Codesage**, a comprehensive platform designed to help users practice and master Data Structures and Algorithms (DSA) by solving LeetCode questions. Codesage allows users to filter questions based on difficulty, topics, and company tags, and tracks their progress over time. Admins can manage questions, users, and platform statistics. The platform is backed by a robust PostgreSQL database with three main tables: users, questions, and users progress.
+Welcome to **Codesage**, a comprehensive platform designed to help users practice and master Data Structures and Algorithms (DSA) by solving Leetcode questions. Codesage allows users to filter questions based on difficulty, topics, and company tags, and tracks their progress over time. Admins can manage questions, users, and platform statistics. The platform is backed by a robust PostgreSQL database with three main tables: users, questions, and users progress.
 
 ## Key Features
 
@@ -16,7 +16,7 @@ Welcome to **Codesage**, a comprehensive platform designed to help users practic
 - **Admin Capabilities**: Admins can manage the list of questions, add new ones, and edit existing questions.
 
 ### Leetcode Integration
-- Users can link their LeetCode accounts (`leetcode_id`) to fetch statistics, such as the number of problems solved across different difficulty levels.
+- Users can link their Leetcode accounts (`leetcode_id`) to fetch statistics, such as the number of problems solved across different difficulty levels.
 
 ### Admin Dashboard
 - **User Management**: Admins can view the number of active users, ban/unban users.
@@ -24,7 +24,7 @@ Welcome to **Codesage**, a comprehensive platform designed to help users practic
 
 ### Data Integrity and Maintenance
 - **Foreign Key Constraints**: `user_id` in `users_progress` references `users(id)` with `ON DELETE CASCADE`, ensuring that when a user is deleted, their progress records are also removed.
-- **Unique Constraints**: Ensure no duplicate usernames, emails, or LeetCode IDs.
+- **Unique Constraints**: Ensure no duplicate usernames, emails, or Leetcode IDs.
 - **Array Fields**: Use arrays (`VARCHAR[]`) for `company_tags` and `topic_tags` in the `questions` table to store multiple tags efficiently.
 
 ## Database Schema
@@ -41,20 +41,20 @@ This table stores information about users on the platform, including both regula
 - `last_seen`: Timestamp of the user's last activity on the platform.
 - `organisation`: The user's affiliated organization (VARCHAR).
 - `country`: The user's country of residence (VARCHAR).
-- `leetcode_id`: The user's LeetCode ID, used for fetching their LeetCode stats (Nullable for admins).
+- `leetcode_id`: The user's Leetcode ID, used for fetching their Leetcode stats (Nullable for admins).
 - `is_banned`: A boolean flag indicating if the user is banned (Nullable for admins, default is FALSE).
 
 **Purpose**:
 This table holds the core user data, managing both authentication and user roles, and tracks user status like activity and ban status.
 
 ### Questions Table
-This table stores the details of the LeetCode questions available on the platform.
+This table stores the details of the Leetcode questions available on the platform.
 
 - `title_slug`: A URL-friendly version of the question title, serving as the primary key (VARCHAR).
 - `question_id`: The unique ID of the question (INT).
 - `title`: The human-readable title of the question (VARCHAR).
 - `difficulty`: The difficulty level of the question (e.g., "Easy", "Medium", "Hard") (VARCHAR).
-- `link`: The URL link to the LeetCode question (VARCHAR).
+- `link`: The URL link to the Leetcode question (VARCHAR).
 - `company_tags`: An array of companies that have asked this question in interviews (VARCHAR[]).
 - `topic_tags`: An array of topic tags related to the question (VARCHAR[]).
 
@@ -62,7 +62,7 @@ This table stores the details of the LeetCode questions available on the platfor
 This table provides detailed information about each DSA question, enabling users to filter questions based on difficulty, topic, and company tags. The `title_slug` uniquely identifies each question and is used to link questions with user progress.
 
 ### Users Progress Table
-This table tracks the progress of users in solving LeetCode questions.
+This table tracks the progress of users in solving Leetcode questions.
 
 - `user_id`: References the `id` in the `users` table (UUID). Acts as the primary key and a foreign key with `ON DELETE CASCADE`.
 - `title_slugs`: An array of `title_slug` values from the `questions` table, indicating the questions solved by the user (VARCHAR[]).
@@ -75,7 +75,7 @@ This table maintains a record of which questions each user has solved, helping u
 ### For Users
 - Practice DSA questions filtered by company, difficulty, and topics.
 - Track progress over time with a personalized dashboard.
-- Link LeetCode accounts to track stats across platforms.
+- Link Leetcode accounts to track stats across platforms.
 
 ### For Admins
 - Manage the list of questions and user base.
