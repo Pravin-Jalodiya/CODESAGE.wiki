@@ -86,4 +86,4 @@ This table maintains a record of which questions each user has solved, helping u
 
 ## API Documentation
 
-For detailed API documentation, please refer to our [Swagger page](https://bettergpt.chat/#).
+For detailed API documentation, please refer to our [Swagger page](https://app.swaggerhub.com/apis/211B221/codesage_restapi/1.0.0).
