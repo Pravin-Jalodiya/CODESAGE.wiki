@@ -15,7 +15,7 @@ Welcome to **Codesage**, a comprehensive platform designed to help users practic
 - **Filter and Search**: Users can filter questions by difficulty, topics, and company tags.
 - **Admin Capabilities**: Admins can manage the list of questions, add new ones, and edit existing questions.
 
-### LeetCode Integration
+### Leetcode Integration
 - Users can link their LeetCode accounts (`leetcode_id`) to fetch statistics, such as the number of problems solved across different difficulty levels.
 
 ### Admin Dashboard
