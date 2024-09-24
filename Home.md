@@ -22,6 +22,23 @@ Welcome to **Codesage**, a comprehensive platform designed to help users practic
 - **User Management**: Admins can view the number of active users, ban/unban users.
 - **Platform Statistics**: Admins can see the total number of questions and various other metrics.
 
+##Endpoints
+
+| Method | Endpoint                             | Description                                                                                     |
+|-------------|--------------------------------------|-------------------------------------------------------------------------------------------------|
+| POST        | `/auth/signup`                       | Signup a new user.                                                                               |
+| POST        | `/auth/login`                        | Login an existing user.                                                                          |
+| POST        | `/auth/logout`                       | Logout the current user.                                                                         |
+| GET         | `/questions`                         | Fetch questions with optional filters like difficulty, company, and topic, with pagination support.|
+| POST        | `/questions`                         | Upload a CSV file to add questions.                                                              |
+| DELETE      | `/question`                          | Delete a specific question.                                                                      |
+| GET         | `/users`                             | Fetch users with optional pagination. If limit and offset are provided, returns users accordingly. Otherwise, all users are returned. |
+| GET         | `/users/profile/{username}`          | Fetch the user's profile by username.                                                            |
+| GET         | `/users/progress/{username}`         | Fetch the user's progress by username.                                                           |
+| PATCH       | `/users/progress/{username}`         | Update the user's progress.                                                                      |
+| GET         | `/platform-stats`                    | Fetch the platform statistics.                                                                   |
+| PATCH       | `/users/update-user-ban-state`       | Update the ban state of a user.                                                                  |
+
 ## Database Schema
 
 ### Users Table
