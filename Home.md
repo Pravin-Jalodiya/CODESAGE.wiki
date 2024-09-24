@@ -22,7 +22,7 @@ Welcome to **Codesage**, a comprehensive platform designed to help users practic
 - **User Management**: Admins can view the number of active users, ban/unban users.
 - **Platform Statistics**: Admins can see the total number of questions and various other metrics.
 
-##Endpoints
+## Endpoints
 
 | Method | Endpoint                             | Description                                                                                     |
 |-------------|--------------------------------------|-------------------------------------------------------------------------------------------------|
