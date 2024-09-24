@@ -98,7 +98,7 @@ This table maintains a record of which questions each user has solved, helping u
 
 - **Leaderboard**: Add a leaderboard to showcase top performers.
 - **Custom Question Sets**: Allow users to create custom sets of questions for targeted practice.
-- **Detailed Analytics**: Offer insights into user progress and performance trends.
+- **Detailed Analytics**: Offer additional insights into user progress and performance trends.
 - **Gamification**: Introduce badges and rewards for milestones reached.
 
 ## API Documentation
