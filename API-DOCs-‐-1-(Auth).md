@@ -142,6 +142,7 @@ Logout the current user.
 - **Method**: POST 
 - **Header**: None
 - **Body**: None
+
     Curl Command:
     ```sh
     curl --location --request POST 'http://localhost:8080/auth/logout'
