@@ -61,11 +61,11 @@ Signup a new user.
         "message": "Invalid request body / Invalid email format / Unsupported email domain"
     }
     ```
-- **409: Conflict - User or Email already exists**
+- **409: Conflict - User or Email or Leetcode Id already exists**
     ```json
     {
         "code": 409,
-        "message": "User already exists / Email already registered"
+        "message": "User already exists / Email already registered / Leetcode id already exists"
     }
     ```
 - **500: Internal Server Error**
