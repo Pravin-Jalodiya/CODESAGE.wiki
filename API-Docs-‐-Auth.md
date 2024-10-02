@@ -15,15 +15,13 @@ Signup a new user.
 - **Body**:
     ```json
     {
-        "standard_user": {
-            "username": "Dummy",
-            "password": "Dummy@123",
-            "name": "Dummy User",
-            "email": "dummy@gmail.com",
-            "organisation": "Dummy Org",
-            "country": "India"
-        },
-        "leetcode_id": "Anish_Sharma22"
+    "username": "{{randomUsername}}",
+    "password": "{{randomPassword}}",
+    "name": "{{$randomFirstName}} {{$randomLastName}}",
+    "email": "{{$randomEmail}}",
+    "organisation": "XYZ company",
+    "country": "India",
+    "leetcode_id": "leetcode_id"
     }
     ```
     Curl Command:
@@ -37,7 +35,7 @@ Signup a new user.
         "email": "Neil39@gmail.com",
         "organisation": "XYZ company",
         "country": "India",
-        "leetcode_id": "Anish_Sharma22"
+        "leetcode_id": "leetcode_id"
     }'
     ```
 
@@ -45,14 +43,13 @@ Signup a new user.
 - **200: User successfully registered**
     ```json
     {
-        "code": 200,
-        "message": "User successfully registered",
-        "user_info": {
-            "username": "dummy",
-            "organisation": "Dummy Org",
-            "country": "India"
-        }
+    "code": 200,
+    "message": "User successfully registered",
+    "user_info": {
+        "role": "user",
+        "username": "username"
     }
+}
     ```
 - **400: Bad Request - Validation error**
     ```json
