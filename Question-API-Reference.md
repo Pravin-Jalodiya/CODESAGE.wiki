@@ -6,7 +6,7 @@
 `/questions`
 
 ### Description
-Fetch questions with optional filters like difficulty, company, and topic, with pagination support.
+Fetch questions with optional filters like difficulty, company, and topic with pagination support.
 
 ### Request
 - **Method**: GET 
