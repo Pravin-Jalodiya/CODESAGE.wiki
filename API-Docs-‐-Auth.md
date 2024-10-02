@@ -54,21 +54,21 @@ Signup a new user.
 - **400: Bad Request - Validation error**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Invalid request body / Invalid email format / Unsupported email domain"
     }
     ```
 - **409: Conflict - User or Email or Leetcode Id already exists**
     ```json
     {
-        "code": 409,
+        "error_code": 1100,
         "message": "User already exists / Email already registered / Leetcode id already exists"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Signup failed"
     }
     ```
@@ -115,14 +115,14 @@ Login an existing user.
 - **400: Bad Request - Invalid username or password**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Invalid username or password / User not found"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Login failed"
     }
     ```
@@ -156,7 +156,7 @@ Logout the current user.
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Logout failed"
     }
     ```
