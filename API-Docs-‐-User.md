@@ -26,28 +26,34 @@ Fetch users with optional pagination. If limit and offset are provided, returns 
 - **200: Fetched users successfully**
     ```json
     {
-        "code": 200,
-        "message": "Fetched users successfully",
-        "users": [
-            {
-                "standard_user": {
-                    "role": "user",
-                    "username": "tanisha",
-                    "name": "Tanisha Sharma",
-                    "email": "tanisha@gmail.com",
-                    "organisation": "Microsoft",
-                    "country": "India",
-                    "isBanned": false
-                },
-                "leetcode_id": "tanisha1",
-                "last_seen": "2024-09-11T14:46:23.571667Z"
-            }
-        ],
-        "total": 11,
-        "limit": 3,
-        "offset": 0,
-        "current_page_users": 3
-    }
+    "code": 200,
+    "message": "Fetched users successfully",
+    "total": 2,
+    "users": [
+        {
+            "role": "user",
+            "username": "pravin",
+            "name": "rebel",
+            "email": "pravin@gmail.com",
+            "organisation": "Watchguard",
+            "country": "brazil",
+            "is_banned": false,
+            "leetcode_id": "PravinJalodiya",
+            "last_seen": "2024-09-30T03:03:48.662667Z"
+        },
+        {
+            "role": "user",
+            "username": "njw0r2qreoh5w",
+            "name": "Jose Monahan",
+            "email": "daisha17@gmail.com",
+            "organisation": "XYZ Company",
+            "country": "India",
+            "is_banned": false,
+            "leetcode_id": "Anish_Sharma22",
+            "last_seen": "2024-10-02T12:55:38.005651Z"
+        }
+    ]
+}
     ```
 - **400: Bad Request - Invalid parameters**
     ```json
