@@ -50,14 +50,14 @@ Fetch questions with optional filters like difficulty, company, and topic, with 
 - **400: Bad Request - Invalid parameters**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Invalid limit: must be a positive number / Invalid offset: must be a non-negative number"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Error fetching questions"
     }
     ```
@@ -94,14 +94,14 @@ Upload a CSV file to add questions.
 - **400: Bad Request - Invalid file**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Error parsing form data"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Error retrieving the file / Error creating temporary file / Error saving the file / Error processing the file"
     }
     ```
@@ -138,21 +138,21 @@ Delete a specific question.
 - **400: Bad Request - Invalid question ID**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Invalid question ID"
     }
     ```
 - **404: Not Found - Question not found**
     ```json
     {
-        "code": 404,
+        "error_code": 1100,
         "message": "Question not found"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Failed to connect to database / Failed to execute query / Internal server error"
     }
     ```
