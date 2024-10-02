@@ -58,14 +58,14 @@ Fetch users with optional pagination. If limit and offset are provided, returns 
 - **400: Bad Request - Invalid parameters**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Invalid limit: must be a positive number / Invalid offset: must be a non-negative number"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Error fetching users"
     }
     ```
@@ -115,21 +115,21 @@ Update the user's profile.
 - **400: Bad Request - Various validation errors**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Empty request body / Invalid request body / Invalid username / Invalid password / Invalid name / Invalid email format / Unsupported email domain / Invalid organization name / Invalid country name / Found invalid field(s): invalid_field"
     }
     ```
 - **403: Forbidden - Attempt to update restricted fields**
     ```json
     {
-        "code": 403,
+        "error_code": 2200,
         "message": "Cannot update restricted field(s): id, role, last_seen, leetcode_id, is_banned"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Failed to update user"
     }
     ```
@@ -174,21 +174,21 @@ Fetch the user's profile by username.
 - **400: Bad Request - Invalid username**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Invalid username"
     }
     ```
 - **404: Not Found - User not found**
     ```json
     {
-        "code": 404,
+        "error_code": 1100,
         "message": "User not found"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Error fetching user profile"
     }
     ```
@@ -271,14 +271,14 @@ Fetch the user's progress by username.
 - **400: Bad Request - Invalid username**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Unauthorized access"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Error fetching data from LeetCode API / Error fetching Codesage stats / Internal server error"
     }
     ```
@@ -315,14 +315,14 @@ Update the user's progress.
 - **400: Bad Request**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Invalid user ID"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Error fetching data from LeetCode API / Database error updating user progress / Internal server error"
     }
     ```
@@ -359,21 +359,21 @@ Delete a specific user by username.
 - **400: Bad Request - Missing username parameter**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Missing username parameter"
     }
     ```
 - **404: Not Found - User not found**
     ```json
     {
-        "code": 404,
+        "error_code": 1100,
         "message": "User not found"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Failed to delete user"
     }
     ```
@@ -427,7 +427,7 @@ Fetch the platform statistics.
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Failed to fetch platform stats"
     }
     ```
@@ -464,21 +464,22 @@ Update the ban state of a user.
 - **400: Bad Request**
     ```json
     {
-        "code": 400,
+        "error_code": 1100,
         "message": "Bad Request: 'username' query parameter is required"
     }
     ```
 - **404: Not Found - User not found**
     ```json
     {
-        "code": 404,
+        "error_code": 1100,
         "message": "User not found"
     }
     ```
 - **500: Internal Server Error**
     ```json
     {
-        "code": 500,
+        "error_code": 9900,
         "message": "Internal Server Error"
     }
     ```
+
